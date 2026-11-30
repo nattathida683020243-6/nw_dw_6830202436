@@ -1,0 +1,54 @@
+[0m07:53:55.533477 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c6bb172120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c6bcfb4b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c6b994f890>]}
+
+
+============================== 07:53:55.538701 | ab32926f-9217-41a2-ae4d-0d568481f372 ==============================
+[0m07:53:55.538701 [info ] [MainThread]: Running with dbt=1.12.7
+[0m07:53:55.540351 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'profiles_dir': 'references', 'hints_enabled': 'True', 'cache_selected_only': 'False', 'invocation_command': 'dbt debug --project-dir references --profiles-dir references', 'log_path': 'references/logs', 'empty': 'None', 'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'version_check': 'True', 'static_parser': 'True', 'quiet': 'False', 'no_print': 'None', 'fail_fast': 'False', 'log_cache_events': 'False', 'use_colors': 'True', 'indirect_selection': 'eager', 'debug': 'False', 'warn_error': 'None', 'printer_width': '80', 'write_json': 'True', 'use_experimental_parser': 'False'}
+[0m07:53:55.556338 [info ] [MainThread]: dbt version: 1.12.7
+[0m07:53:55.561853 [info ] [MainThread]: python version: 3.14.2
+[0m07:53:55.562566 [info ] [MainThread]: python path: /workspaces/nw_dw_6830202436/.venv/bin/python
+[0m07:53:55.563637 [info ] [MainThread]: os info: Linux-6.8.0-1070-azure-x86_64-with-glibc2.39
+[0m07:53:55.748367 [info ] [MainThread]: Using profiles dir at references
+[0m07:53:55.749289 [info ] [MainThread]: Using profiles.yml file at references/profiles.yml
+[0m07:53:55.750054 [info ] [MainThread]: Using dbt_project.yml file at references/dbt_project.yml
+[0m07:53:55.752955 [info ] [MainThread]: adapter type: duckdb
+[0m07:53:55.753792 [info ] [MainThread]: adapter version: 1.11.1
+[0m07:53:55.941329 [info ] [MainThread]: Configuration:
+[0m07:53:55.942188 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m07:53:55.942838 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m07:53:55.943460 [info ] [MainThread]: Required dependencies:
+[0m07:53:55.945572 [debug] [MainThread]: Executing "git --help"
+[0m07:53:55.950662 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m07:53:55.951669 [debug] [MainThread]: STDERR: "b''"
+[0m07:53:55.952310 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m07:53:55.953007 [info ] [MainThread]: Connection:
+[0m07:53:55.953637 [info ] [MainThread]:   database: northwind
+[0m07:53:55.954269 [info ] [MainThread]:   schema: main
+[0m07:53:55.954960 [info ] [MainThread]:   path: northwind.duckdb
+[0m07:53:55.955585 [info ] [MainThread]:   config_options: None
+[0m07:53:55.956315 [info ] [MainThread]:   extensions: None
+[0m07:53:55.958797 [info ] [MainThread]:   settings: {}
+[0m07:53:55.963280 [info ] [MainThread]:   external_root: .
+[0m07:53:55.964970 [info ] [MainThread]:   use_credential_provider: None
+[0m07:53:55.967612 [info ] [MainThread]:   attach: None
+[0m07:53:55.970024 [info ] [MainThread]:   filesystems: None
+[0m07:53:55.971042 [info ] [MainThread]:   remote: None
+[0m07:53:55.971704 [info ] [MainThread]:   plugins: None
+[0m07:53:55.974203 [info ] [MainThread]:   disable_transactions: False
+[0m07:53:55.975968 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m07:53:56.101661 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m07:53:56.161734 [debug] [MainThread]: Using duckdb connection "debug"
+[0m07:53:56.162313 [debug] [MainThread]: On debug: select 1 as id
+[0m07:53:56.162792 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m07:53:56.192925 [debug] [MainThread]: SQL status: OK in 0.030 seconds
+[0m07:53:56.194071 [debug] [MainThread]: On debug: Close
+[0m07:53:56.197033 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m07:53:56.197623 [info ] [MainThread]: [32mAll checks passed![0m
+[0m07:53:56.199559 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 0.80779755, "process_in_blocks": "264", "process_kernel_time": 0.354078, "process_mem_max_rss": "169808", "process_out_blocks": "24", "process_user_time": 2.255758}
+[0m07:53:56.200571 [debug] [MainThread]: Command `dbt debug` succeeded at 07:53:56.200396 after 0.81 seconds
+[0m07:53:56.201161 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m07:53:56.201664 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c6b4a66b10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c6b49dfe30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c6b455c7c0>]}
+[0m07:53:56.202701 [debug] [MainThread]: Flushing usage events
+[0m07:53:57.165797 [debug] [MainThread]: An error was encountered while trying to flush usage events
