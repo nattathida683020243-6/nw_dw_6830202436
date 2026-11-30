@@ -9,7 +9,13 @@ sources:
         description: ลูกค้า
       - name: employees
         description: พนักงาน
+      - name: products
+        description: สินค้า
       - name: shippers
         description: บริษัทขนส่ง
       - name: suppliers
         description: ผู้จำหน่ายสินค้า
+      - name: orders
+        description: คำสั่งซื้อ
+      - name: order_details
+        description: รายการสินค้าในคำสั่งซื้อ

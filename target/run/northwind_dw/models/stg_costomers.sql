@@ -1,7 +1,7 @@
 
   
   create view "northwind"."main"."stg_costomers__dbt_tmp" as (
-    select distinct
+    select
     id          as customer_id,
     company,
     last_name,
