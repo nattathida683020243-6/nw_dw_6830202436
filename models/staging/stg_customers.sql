@@ -1,9 +1,6 @@
-
-  
-  create view "northwind"."main"."stg_employees__dbt_tmp" as (
-    select distinct
-    id as employee_id,
-    company as employee_company,
+select distinct
+    id          as customer_id,
+    company,
     last_name,
     first_name,
     email_address,
@@ -20,5 +17,4 @@
     web_page,
     notes,
     attachments
-from "northwind"."raw"."employees"
-  );
+from {{ source('raw', 'customer') }}

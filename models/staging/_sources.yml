@@ -19,3 +19,7 @@ sources:
         description: คำสั่งซื้อ
       - name: order_details
         description: รายการสินค้าในคำสั่งซื้อ
+      - name: legacy_orders
+        description: คำสั่งซื้อจากระบบเดิม
+      - name: legacy_order_details
+        description: รายการสินค้าในคำสั่งซื้อจากระบบเดิม

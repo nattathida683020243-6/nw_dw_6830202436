@@ -1,12 +1,13 @@
 select
+    'current' as source_system,
     id as order_detail_id,
     order_id,
     product_id,
     quantity,
     unit_price,
-    discount,
+    cast(discount as decimal(5, 2)) as discount,
     status_id,
-    date_allocated,
+    cast(nullif(cast(date_allocated as varchar), '') as date) as date_allocated,
     purchase_order_id,
     inventory_id
 from {{ source('raw', 'order_details') }}

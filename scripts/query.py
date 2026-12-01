@@ -13,8 +13,7 @@ import duckdb
 sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = Path(__file__).resolve().parent.parent
-RAW_DB_PATH = ROOT / "northwind.duckdb"
-DW_DB_PATH = ROOT / "northwind_dw.duckdb"
+DB_PATH = ROOT / "northwind.duckdb"
 
 
 def main() -> None:
@@ -23,9 +22,8 @@ def main() -> None:
 
     arg = sys.argv[1]
     sql = Path(arg).read_text(encoding="utf-8") if arg.endswith(".sql") else arg
-    db_path = RAW_DB_PATH if "raw." in sql.lower() else DW_DB_PATH
 
-    con = duckdb.connect(str(db_path), read_only=True)
+    con = duckdb.connect(str(DB_PATH), read_only=True)
     result = con.execute(sql)
     columns = [d[0] for d in result.description]
     rows = result.fetchall()
