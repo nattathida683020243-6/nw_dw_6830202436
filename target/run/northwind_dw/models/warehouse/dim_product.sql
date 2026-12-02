@@ -6,7 +6,15 @@
   
     
     as (
-      select
+      with product as (
+    select * from "northwind"."main_staging"."stg_products"
+),
+
+suppliers as (
+    select * from "northwind"."main_staging"."stg_suppliers"
+)
+
+select
     cast(row_number() over (order by p.product_id) as integer) as product_key,
     p.product_id,
     p.supplier_id,
