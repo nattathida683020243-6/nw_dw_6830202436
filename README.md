@@ -24,6 +24,6 @@ dbt run --profiles-dir .
 If Windows blocks `dbt.exe`, run the same commands through Python:
 
 ```bash
-python -c 'from dbt.cli.main import cli; cli()' debug --profiles-dir .
-python -c 'from dbt.cli.main import cli; cli()' run --profiles-dir .
+./.venv/Scripts/python.exe -c 'from dbt.cli.main import cli; cli()' debug --profiles-dir .
+./.venv/Scripts/python.exe -c 'from dbt.cli.main import cli; cli()' run --profiles-dir .
 ```
