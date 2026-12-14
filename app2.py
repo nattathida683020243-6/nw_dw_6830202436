@@ -110,7 +110,11 @@ with duckdb.connect(str(DB_PATH), read_only=True) as connection:
                 }
             )
         st.dataframe(
-            pd.DataFrame(table_details), hide_index=True, width="stretch"
+            pd.DataFrame(table_details),
+            hide_index=True,
+            width="stretch",
+            height=(len(table_details) + 1) * 35,
+            row_height=35,
         )
 
     elif page == pages[1]:
