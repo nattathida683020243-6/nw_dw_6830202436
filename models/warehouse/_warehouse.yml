@@ -7,6 +7,8 @@ models:
         data_tests: [not_null, unique]
       - name: customer_id
         data_tests: [not_null, unique]
+      - name: insertion_timestamp
+        data_tests: [not_null]
 
   - name: dim_employee
     columns:
@@ -14,6 +16,8 @@ models:
         data_tests: [not_null, unique]
       - name: employee_id
         data_tests: [not_null, unique]
+      - name: insertion_timestamp
+        data_tests: [not_null]
 
   - name: dim_product
     columns:
@@ -21,11 +25,17 @@ models:
         data_tests: [not_null, unique]
       - name: product_id
         data_tests: [not_null, unique]
+      - name: insertion_timestamp
+        data_tests: [not_null]
 
   - name: dim_shipper
     columns:
       - name: shipper_key
         data_tests: [not_null, unique]
+      - name: shipper_id
+        data_tests: [not_null, unique]
+      - name: insertion_timestamp
+        data_tests: [not_null]
 
   - name: dim_date
     columns:
@@ -33,6 +43,8 @@ models:
         data_tests: [not_null, unique]
       - name: date_day
         data_tests: [not_null, unique]
+      - name: insertion_timestamp
+        data_tests: [not_null]
 
   - name: fact_sales
     columns:
@@ -76,3 +88,5 @@ models:
               arguments:
                 to: ref('dim_shipper')
                 field: shipper_key
+      - name: insertion_timestamp
+        data_tests: [not_null]

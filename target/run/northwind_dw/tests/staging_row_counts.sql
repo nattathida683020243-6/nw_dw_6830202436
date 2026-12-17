@@ -8,7 +8,8 @@
       
     
   with actual as (
-    select 'stg_customers' as model_name, count(*) as row_count from "northwind"."main_staging"."stg_customers"
+    select 'stg_customers' as model_name, count(*) as actual_count
+    from "northwind"."main_staging"."stg_customers"
     union all
     select 'stg_employees', count(*) from "northwind"."main_staging"."stg_employees"
     union all
@@ -28,22 +29,26 @@
 ),
 expected as (
     select *
-    from (values
-        ('stg_customers', 29),
-        ('stg_employees', 9),
-        ('stg_suppliers', 10),
-        ('stg_shippers', 3),
-        ('stg_products', 45),
-        ('stg_orders', 48),
-        ('stg_order_details', 58),
-        ('stg_legacy_orders', 830),
-        ('stg_legacy_order_details', 2155)
-    ) as counts(model_name, row_count)
+    from (
+        values
+            ('stg_customers', 29),
+            ('stg_employees', 9),
+            ('stg_suppliers', 10),
+            ('stg_shippers', 3),
+            ('stg_products', 45),
+            ('stg_orders', 48),
+            ('stg_order_details', 58),
+            ('stg_legacy_orders', 830),
+            ('stg_legacy_order_details', 2155)
+    ) as expected_rows(model_name, expected_count)
 )
-select actual.model_name, actual.row_count, expected.row_count as expected_row_count
+select
+    actual.model_name,
+    actual.actual_count,
+    expected.expected_count
 from actual
 join expected using (model_name)
-where actual.row_count != expected.row_count
+where actual.actual_count != expected.expected_count
   
   
       
